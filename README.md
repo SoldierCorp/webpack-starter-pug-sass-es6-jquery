@@ -63,11 +63,5 @@ Any contributions are welcome! Simply fork this repository and submit your pull 
 
 Feel free to use this project however you like. It would be awesome if you could include a link or mention to the original repository or me, so more people can discover and use it in their projects! 🙂
 
-## Donations
-
-A donation to buy more coffee is always appreciated!
-
-<a href="https://www.buymeacoffee.com/edgardo" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: auto !important;width: auto !important;" ></a>
-
 ## Blog Post
 https://sectorgeek.com/simple-webpack-starter-with-pug-sass-jquery-es6-and-more/
